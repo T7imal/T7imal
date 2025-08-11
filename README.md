@@ -13,4 +13,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
+## Hi there 👋
+
+[![T7imal's GitHub stats](https://github-readme-stats.vercel.app/api?username=T7imal&show_icons=true&theme=radical)](https://github.com/T7imal)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=T7imal&show_icons=true&theme=radical&layout=compact)](https://github.com/T7imal)
